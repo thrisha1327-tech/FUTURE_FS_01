@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './styles/globals.css';
+
+:root {
+  color-scheme: dark;
+}
+
+.light {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+  font-family: 'Inter', sans-serif;
+}
+
+body.light {
+  @apply bg-slate-50 text-slate-900;
+}
+
+::selection {
+  @apply bg-cyan-500 text-slate-900;
+}
+
+a {
+  @apply transition-colors duration-300;
+}
+
+button {
+  @apply outline-none;
+}
+
+img {
+  @apply max-w-full block;
+}
+
+.fade-up {
+  animation: fadeUp 0.9s ease forwards;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
